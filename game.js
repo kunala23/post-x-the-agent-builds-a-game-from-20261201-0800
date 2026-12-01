@@ -216,10 +216,10 @@ function draw() {
   ctx.fillStyle = "#ffffff";
   ctx.textAlign = "right";
   ctx.fillText("LVL " + state.level, W - 60, 210);
-  ctx.textAlign = "left";
+  // Lives top-right, clear of the make.fun badge (top-left).
   ctx.fillStyle = "#ff5470";
   ctx.font = "700 52px 'JetBrains Mono', monospace";
-  ctx.fillText("♥".repeat(Math.max(0, state.lives)) + "♡".repeat(Math.max(0, 3 - state.lives)), 60, 290);
+  ctx.fillText("♥".repeat(Math.max(0, state.lives)) + "♡".repeat(Math.max(0, 3 - state.lives)), W - 60, 290);
 
   ctx.textAlign = "center";
   ctx.fillStyle = "rgba(255,255,255,0.55)";
